@@ -34,3 +34,5 @@ Las fotos de las actividades hechas a mano están en `images/`.
 | Proyecto | Qué es | Dónde está |
 |---|---|---|
 | Proyecto 1: Esquivar pelotas | Juego en Pygame donde un árbol de decisión y una red neuronal aprenden a esquivar pelotas con los datos de cómo juego yo | `proyectos/P1_pelotita/` |
+| Proyecto 2: CNN de catástrofes | Red convolucional que reconoce incendio, inundación, terremoto, tornado y tsunami, también en video en tiempo real | `proyectos/P2_CNN_catastrofes/` |
+| Proyecto 2: CNN de caras | Red convolucional que reconoce la cara de 5 personas en tiempo real, con Haar Cascade para encontrar la cara | `proyectos/P2_CNN_caras/` |
